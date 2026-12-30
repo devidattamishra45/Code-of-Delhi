@@ -1,7 +1,7 @@
 import json
 
 def clean_data(data):
-    # Remove users with missing names
+    
     data["users"] = [user for user in data["users"] if user["name"].strip()]
     
     # Remove duplicate friends
